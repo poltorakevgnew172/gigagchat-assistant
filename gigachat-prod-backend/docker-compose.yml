@@ -1,0 +1,16 @@
+services:
+  gigachat-api:
+    build: .
+    container_name: gigachat-prod-backend
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: "1.5"

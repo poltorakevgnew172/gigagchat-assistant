@@ -1,0 +1,11 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+gigachat>=0.1.35
+pydantic-settings==2.5.2
+sqlalchemy[asyncio]==2.0.35
+aiosqlite==0.20.0
+tenacity==9.0.0
+slowapi==0.1.9
+numpy==2.1.2
+pypdf==5.1.0
+python-multipart==0.0.12
