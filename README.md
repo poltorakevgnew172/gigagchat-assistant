@@ -70,7 +70,7 @@
 
 1. Клонируйте репозиторий и перейдите в папку бэкенда:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/poltorakevgnew172/gigagchat-assistant
    cd gigachat-assistant/gigachat-prod-backend
    ```
 2. Создайте файл `.env` на основе шаблона и укажите ваш ключ авторизации из [Studio Сбер](https://sber.ru):
